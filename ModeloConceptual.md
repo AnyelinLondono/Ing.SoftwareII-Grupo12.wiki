@@ -1,7 +1,7 @@
 MIGUEL MOLINA
 
 
-![image](https://github.com/AnyelinLondono/Ing.SoftwareII-Grupo12/assets/152354996/7a8c2240-1221-4d8b-ad29-a04e18a2b4a7)
+![image](https://github.com/AnyelinLondono/Ing.SoftwareII-Grupo12/assets/152354996/097e1e83-479d-4e16-9be6-b6ece4115fd3)
 
 
 
