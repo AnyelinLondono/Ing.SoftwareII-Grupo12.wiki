@@ -1,0 +1,7 @@
+| Código | Nombre | Descripción | Responsable |
+|------|-------|------|------|
+|HU001|Inscribir y/o modificar y/o eliminar Equipos, jugadores y estadio|Como administrador del proyecto, quiero crear un nuevo equipo donde se almacene toda su información necesaria incluyendo los jugadores del equipo y el estadio donde jugará de local. Esta HU es necesaria ya que es una de las funcionalidades esenciales del sistema| @MiguelMolina16 |
+|HU002|Crear cronograma| Como administrador del proyecto, quiero crear un mecanismo que permita crear los emparejamientos de los equipos de forma justa y equilibrada. | @MiguelMolina16 |
+|HU003|Datos Probabilísticos siguiente jornada|Como administrador deseo brindarles a los usuarios una proyección de probabilidades de resultados de partidos futuros de la siguiente jornada.|@MiguelMolina16|
+|HU004|Datos Probabilísticos siguiente jornada|Como administrador deseo brindarles a los usuarios una proyección de probabilidades de resultados de partidos futuros de la siguiente jornada.|@MiguelMolina16|
+|HU005|Bases de datos|Como administrador necesito las bases de datos donde ir almacenando los resultados históricos de partidos con los cuales presentar al usuario y realizar las proyecciones probabilísticas, la base de datos de jugadores, la base de datos de estadios disponibles para cada torneo.|@MiguelMolina16|
