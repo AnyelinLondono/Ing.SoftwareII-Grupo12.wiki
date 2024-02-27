@@ -1,6 +1,7 @@
 
+![image](https://github.com/AnyelinLondono/Ing.SoftwareII-Grupo12/assets/149441669/fec863c4-dcb4-4655-8ebe-7168ca294c28)
 
-![image](https://github.com/AnyelinLondono/Ing.SoftwareII-Grupo12/assets/152354996/097e1e83-479d-4e16-9be6-b6ece4115fd3)
+
 
 
 | Concepto | Descripción | Observaciones |
