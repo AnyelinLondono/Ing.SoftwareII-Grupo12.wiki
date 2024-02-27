@@ -1,9 +1,9 @@
-MIGUEL MOLINA
 
 
 ![image](https://github.com/AnyelinLondono/Ing.SoftwareII-Grupo12/assets/152354996/097e1e83-479d-4e16-9be6-b6ece4115fd3)
 
-![modelo conceptual drawio (1)](https://github.com/AnyelinLondono/Ing.SoftwareII-Grupo12/assets/149441669/579c058f-59f7-4443-aafa-181035b441f8)
+
+![modelo conceptual drawio](https://drive.google.com/file/d/1NAYYbMMG1tW0Vg98AE9wp-G0WthkYUeK/view?usp=sharing)
 
 
 | Concepto | Descripción | Observaciones |
