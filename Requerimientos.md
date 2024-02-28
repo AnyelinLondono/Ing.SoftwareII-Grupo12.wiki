@@ -1,4 +1,3 @@
-MIGUEL MOLINA
 
 | Código | Descripción | Rol | Usuario Funcional |
 |------|-------|------|------|
