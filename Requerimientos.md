@@ -2,7 +2,7 @@ MIGUEL MOLINA
 
 | Código | Descripción | Rol | Usuario Funcional |
 |------|-------|------|------|
-|RQ-01|Inscribir equipos, jugadores de los equipos y sus respectivos estadios. En este proceso es posible que hayan cambios por parte de cada uno de los clubes  y/o errores de transcripción por parte de Horacio por tanto se debe tener en cuenta que no solo se debe poder ingresar algún nuevo registro sino que se pueda también modificar los ya existentes. | Desarrollador | Horacio |
+|RQ-01|Inscribir equipos, jugadores de los equipos y sus respectivos estadios. En este proceso es posible que hayan cambios por parte de cada uno de los clubes  y/o errores de transcripción por parte de Horacio por tanto se debe tener en cuenta que no solo se debe poder ingresar algún nuevo registro sino que se pueda también modificar los ya existentes en las bases de datos. | Desarrollador | Horacio |
 | RQ-2 | Horacio debe poder tener una herramienta que le permita crear el mixture de partidos donde estos deben tener la concordancia esperada de no repetición de partidos, no utilización de un mismo estadio a un mismo rango de tiempo por más de dos equipos y donde se vea la misma cantidad de partidos para cada equipo.  | Desarrollador | Horacio |
 | RQ-3 | Nepomuceno como cliente del sistema desea ver el rendimiento de cada equipo, donde se observe los partidos ganados, perdidos y empatados de cada equipo; los goles marcados de cada partido, el estadio donde se jugó.  | Cliente | Nepomuceno |
 | RQ-4 | Horacio con la información histórica de partidos da una proyección de las probabilidades de determinados marcadores de la siguiente jornada mediante un modelo estadístico. | Desarrollador | Horacio |
