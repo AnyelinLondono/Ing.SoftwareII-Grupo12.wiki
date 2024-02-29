@@ -7,7 +7,6 @@ Modelo conceptual
 Análisis
 
 * [Requerimientos](Requerimientos)
-* [Casos de uso](Casosdeuso)
 * [Historias de usuario](Historiasdeusuario)
 -----
 
