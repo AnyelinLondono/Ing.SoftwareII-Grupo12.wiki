@@ -1,6 +1,6 @@
 | Código | Nombre | Descripción | Responsable |
 |------|-------|------|------|
-|[HU001](HU001)|Inscribir Equipo|Como desarrollador, debo implementar la funcionalidad que permita inscribir un nuevo equipo en el sistema, ingresando toda su información necesaria.| @MiguelMolina16 |
+|[HU001](HU001)|Como administrador del proyecto, quiero poder inscribir un nuevo equipo en el sistema, ingresando toda su información necesaria.| @MiguelMolina16 |
 |[HU002](HU002)|Modificar Equipo|Como administrador del proyecto, quiero poder modificar la información de un equipo existente en el sistema, incluyendo su nombre, uniforme, técnico, dirección y estadio.| @AnyelinLondono |
 |[HU003](HU003)|Eliminar Equipo|Como administrador del proyecto, quiero poder eliminar un equipo del sistema, junto con toda su información asociada, incluyendo jugadores y estadio.| @MiguelMolina16 |
 |[HU004](HU004)|Inscribir Jugador|Como administrador del proyecto, quiero poder inscribir un nuevo jugador en el sistema, ingresando toda su información necesaria.| @AnyelinLondono |
