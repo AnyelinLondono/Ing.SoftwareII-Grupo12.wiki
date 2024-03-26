@@ -1,5 +1,3 @@
-Proyecto Ing. Software II - Grp.12
-
 | Prioridad | Id | Historia | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
 |------|-------|------|------|-------|------|------|-------|
 |1|H001|Inscribir Equipo|8|X||||
